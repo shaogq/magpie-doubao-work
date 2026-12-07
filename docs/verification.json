@@ -1,0 +1,842 @@
+{
+  "date": "2026-11-28",
+  "version": "0.6.5",
+  "browserHandoff": {
+    "previousVersion": {
+      "runtime": "Windows Bun 1.4.5",
+      "launcherExitCode": 0,
+      "startupError": "DW_BROWSER_EXITED",
+      "cleanupError": "EBUSY"
+    },
+    "localHost": {
+      "magpie": "0.1.4676",
+      "bun": "1.4.5",
+      "realChrome": true,
+      "launcherExitCode": 0,
+      "unicodeAndSpacedProfile": true,
+      "cancelledAndCleaned": true
+    },
+    "pluginCI": {
+      "codeCommit": "acfff361e77bd5cf34c7a52abe75a3484c68bdb5",
+      "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/46138614193",
+      "passed": 8
+    },
+    "gatewayCI": {
+      "codeCommit": "321375925b5880b2af69ab7af63f98f1cfb4dccf",
+      "url": "https://github.com/3294798852/doubao-work-gateway/actions/runs/46138614072",
+      "passed": 8
+    },
+    "pending": "The original reporter's machine and manual account sign-in remain to be tested."
+  },
+  "source": "3294798852/doubao-work-gateway@v0.5.0",
+  "hostBaseline": "11ab58c5874268d2607ff43f6ce13abb366c518b",
+  "local": {
+    "os": "Windows 11",
+    "node": "24.18.0",
+    "syntax": "passed",
+    "testsPassed": 71,
+    "testsFailed": 0,
+    "affectedRecheck": {
+      "nativeClientAndDevice": 14,
+      "magpieAndDevice": 26
+    },
+    "fullSuiteBaseline": "0.6.3 implementation before two additional focused regression cases"
+  },
+  "hostSmoke": {
+    "bun": "1.4.4",
+    "version": "0.6.3",
+    "result": "passed",
+    "upstream": "synthetic fixtures",
+    "toolCalling": "passed",
+    "toolResultContinuation": "passed",
+    "shortSseSnapshot": "passed",
+    "tokenUsage": "passed",
+    "modelDisplayNames": "passed",
+    "verificationRecovery": "passed",
+    "webContextChat": "passed",
+    "webContextRestart": "passed"
+  },
+  "search": {
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "queriesPerLanguage": 34,
+    "matchedChecks": 68,
+    "nameBytes": 46,
+    "enSummaryBytes": 274,
+    "zhSummaryBytes": 270,
+    "matcher": "Magpie plugins.js current-language summary and substring matching",
+    "github": [
+      {
+        "query": "repo:3294798852/magpie-doubao-work topic:magpie-plugin archived:false fork:false",
+        "total": 1,
+        "found": true
+      },
+      {
+        "query": "magpie-doubao-work in:name",
+        "total": 2,
+        "found": true
+      },
+      {
+        "query": "豆包工作 magpie in:name,description",
+        "total": 5,
+        "found": true
+      },
+      {
+        "query": "豆包插件 magpie in:name,description",
+        "total": 1,
+        "found": true
+      },
+      {
+        "query": "Doubao Work Magpie in:name,description",
+        "total": 5,
+        "found": true
+      },
+      {
+        "query": "doubaowork magpie in:name,description",
+        "total": 2,
+        "found": true
+      },
+      {
+        "query": "豆包 magpie in:name,description",
+        "total": 8,
+        "found": true
+      },
+      {
+        "query": "doubao plugin in:name,description",
+        "total": 87,
+        "found": true
+      }
+    ]
+  },
+  "codeCommit": "8219662479e4faae7a6feee915f5dffeb6fcbb0c",
+  "ci": {
+    "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/43553147362",
+    "codeCommit": "c35c1441a1c626f7f445f550a3606cd8f98bed56",
+    "jobs": [
+      {
+        "name": "Tests (macos-15, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (macos-15, Node 24)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (windows-2025, Node 24)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (windows-2025, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (ubuntu-24.04, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (ubuntu-24.04, Node 24)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "githubInstall": {
+    "specifier": "github:3294798852/magpie-doubao-work",
+    "commit": "9bd4beaff6574dcfc4b326f37746d9f62267ea90",
+    "bun": "1.4.4",
+    "hostSmoke": "passed",
+    "version": "0.5.0"
+  },
+  "market": {
+    "topic": "magpie-plugin",
+    "repository": "3294798852/magpie-doubao-work",
+    "gatewayDiscoveryTopic": "removed"
+  },
+  "live": {
+    "os": "Windows 11",
+    "version": "0.5.1",
+    "magpie": "0.1.3620",
+    "bun": "1.4.4",
+    "modelsDiscovered": 10,
+    "model": "person-deepseek-v4-1-flash-261017",
+    "before": {
+      "status": 429,
+      "code": 710022004
+    },
+    "deviceSource": "%LOCALAPPDATA%/Doubao/User Data/Local State",
+    "nativeText": "OK",
+    "nonstream": {
+      "entry": "magpie provider test",
+      "result": "passed",
+      "durationMs": 6916
+    },
+    "stream": {
+      "entry": "Magpie /v1/chat/completions",
+      "status": 200,
+      "text": "OK",
+      "done": true,
+      "durationMs": 9900
+    },
+    "accountState": "ready",
+    "legacyPluginDisabled": true,
+    "pending": [
+      "Other nine models",
+      "Live Linux/macOS accounts",
+      "Live daily check-in"
+    ]
+  },
+  "portability": {
+    "version": "0.5.2",
+    "source": "Windows account export",
+    "destination": "isolated WSL Ubuntu on the same physical computer",
+    "os": "linux",
+    "runtime": "Bun 1.4.4",
+    "model": "person-deepseek-v4-1-flash-261017",
+    "gateway": {
+      "status": 200,
+      "text": "OK",
+      "deviceContextPreserved": true,
+      "destinationDeviceLookups": 0
+    },
+    "plugin": {
+      "host": "Magpie Bun host",
+      "status": 200,
+      "text": "OK",
+      "done": true,
+      "deviceContextPreserved": true,
+      "isolatedHome": true
+    },
+    "passed": true,
+    "windows": {
+      "version": "0.5.2",
+      "provider": "doubaowork",
+      "model": "person-deepseek-v4-1-flash-261017",
+      "exit": 0,
+      "output": "✓ chat       5363 ms · person-deepseek-v4-1-flash-261017",
+      "error": ""
+    },
+    "pending": [
+      "Other physical computers and network exits",
+      "Live macOS accounts",
+      "Other nine models",
+      "Live daily check-in"
+    ]
+  },
+  "toolCalling": {
+    "version": "0.6.0",
+    "client": "dsh 0.2.0-rc.2 headless",
+    "model": "person-deepseek-v4-1-flash-261017",
+    "native": {
+      "passed": true,
+      "modelRequests": 2,
+      "requestsCompleted": true,
+      "toolResultReturned": true,
+      "finalMatchesFile": true
+    },
+    "magpie": {
+      "passed": true,
+      "readCalls": 1,
+      "completedResults": 1,
+      "callIdMatched": true,
+      "finalMatchesFile": true
+    },
+    "pending": [
+      "strict=true constrained decoding",
+      "custom grammar tools",
+      "legacy functions/function_call interface",
+      "Other client versions and live models"
+    ]
+  },
+  "sseOutput": {
+    "baselineVersion": "0.6.0",
+    "baselineTests": 8,
+    "baselineFailed": 7,
+    "newRegressionTests": 9,
+    "realModels": [
+      {
+        "model": "person-deepseek-v4-1-flash-261017",
+        "events": 31,
+        "endTypes": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "upstreamStandardUsage": false,
+        "streamPassed": true,
+        "nonstreamPassed": true
+      },
+      {
+        "model": "5",
+        "events": 34,
+        "endTypes": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "upstreamStandardUsage": false,
+        "streamPassed": true,
+        "nonstreamPassed": true
+      },
+      {
+        "model": "seed-lite-7b",
+        "events": 48,
+        "endTypes": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "upstreamStandardUsage": false,
+        "streamPassed": true,
+        "nonstreamPassed": true
+      }
+    ],
+    "remoteReport": {
+      "rawCaptureAvailable": false,
+      "exactFailureReproduced": false
+    },
+    "scope": "End-level handling, encoded block snapshots, mixed deltas, message-scoped block IDs, reasoning metadata, CR framing and standard upstream usage",
+    "ci": [
+      {
+        "repository": "magpie-doubao-work",
+        "commit": "1227efc4e2c553b94647902bbe8e7104a16f1420",
+        "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/43412890988",
+        "conclusion": "success",
+        "jobsPassed": 6
+      },
+      {
+        "repository": "doubao-work-gateway",
+        "commit": "3b50fff7f06c0ca10d434a41e729596ce5aa12e5",
+        "url": "https://github.com/3294798852/doubao-work-gateway/actions/runs/43412901170",
+        "conclusion": "success",
+        "jobsPassed": 6
+      }
+    ],
+    "localGateway": [
+      {
+        "version": "0.6.1",
+        "model": "doubaowork/person-deepseek-v4-1-flash-261017",
+        "stream": false,
+        "status": 200,
+        "finish": "stop",
+        "standardUsagePresent": false,
+        "passed": true
+      },
+      {
+        "version": "0.6.1",
+        "model": "doubaowork/person-deepseek-v4-1-flash-261017",
+        "stream": true,
+        "status": 200,
+        "finish": "stop",
+        "done": true,
+        "errors": [],
+        "standardUsagePresent": false,
+        "passed": true
+      }
+    ]
+  },
+  "ciBaseline": {
+    "version": "0.6.1",
+    "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/43412890988",
+    "codeCommit": "1227efc4e2c553b94647902bbe8e7104a16f1420",
+    "jobs": [
+      {
+        "name": "Tests (ubuntu-24.04, Node 24)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (windows-2025, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (ubuntu-24.04, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (macos-15, Node 22)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (macos-15, Node 24)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Tests (windows-2025, Node 24)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "modelNamesAndVerification": {
+    "models": [
+      {
+        "id": "5",
+        "name": "豆包 2.1 Pro",
+        "modeName": "工作任务"
+      },
+      {
+        "id": "9",
+        "name": "自动",
+        "modeName": "工作任务"
+      }
+    ],
+    "live": {
+      "setup": "Copied account in memory with a simulated legacy verification state; user account files are unchanged",
+      "oldPlugin": {
+        "status": 429,
+        "code": 710022004,
+        "type": "account_verification_required",
+        "state": "needs_verification",
+        "upstreamChatCalls": 0
+      },
+      "newPlugin": {
+        "status": 200,
+        "text": "OK",
+        "state": "ready",
+        "upstreamChatCalls": 1
+      },
+      "gateway": {
+        "status": 200,
+        "text": "好",
+        "state": "ready",
+        "upstreamChatCalls": 1
+      },
+      "passed": true,
+      "transport": "Process-local DNS resolver, ordinary HTTPS with certificate validation"
+    },
+    "hostSmoke": true,
+    "gatewayTestsPassed": 110,
+    "remoteInitialVerificationTrigger": "Raw request and response are unavailable",
+    "ci": [
+      {
+        "repository": "magpie-doubao-work",
+        "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/43553147362",
+        "commit": "c35c1441a1c626f7f445f550a3606cd8f98bed56",
+        "jobsPassed": 6
+      },
+      {
+        "repository": "doubao-work-gateway",
+        "url": "https://github.com/3294798852/doubao-work-gateway/actions/runs/43553236472",
+        "commit": "ea03ddd7440c95f35aaa31008cc953a2c368dea5",
+        "jobsPassed": 6
+      }
+    ],
+    "installedVersion": "0.6.2",
+    "runningLocalGateway": {
+      "date": "2026-11-14",
+      "model": "doubaowork/person-deepseek-v4-1-flash-261017",
+      "entry": "Running local Magpie HTTP gateway",
+      "status": 200,
+      "text": "OK",
+      "finish": "stop",
+      "models": [
+        {
+          "id": "5",
+          "name": "豆包 2.1 Pro"
+        },
+        {
+          "id": "9",
+          "name": "自动"
+        }
+      ],
+      "passed": true
+    }
+  },
+  "automaticWebContext": {
+    "version": "0.6.3",
+    "date": "2026-11-14",
+    "live": {
+      "plugin": {
+        "status": 200,
+        "text": "OK",
+        "finish": "stop",
+        "state": "ready",
+        "bootstraps": 1
+      },
+      "gateway": {
+        "status": 200,
+        "content": true,
+        "done": true,
+        "sourceBootstraps": 1,
+        "targetBootstraps": 0
+      },
+      "nativeDeviceReads": 0,
+      "passed": true
+    },
+    "windowsToIsolatedUbuntu": {
+      "os": "linux",
+      "runtime": "Bun 1.4.4",
+      "profile": "web",
+      "gateway": {
+        "status": 200,
+        "text": "OK",
+        "deviceContextPreserved": true,
+        "destinationDeviceLookups": 0
+      },
+      "plugin": {
+        "host": "Magpie Bun host",
+        "status": 200,
+        "text": "OK",
+        "done": true,
+        "deviceContextPreserved": true,
+        "isolatedHome": true
+      },
+      "passed": true
+    },
+    "gatewayLocalTestsPassed": 119,
+    "currentTestCounts": {
+      "plugin": 73,
+      "gateway": 121
+    },
+    "remoteOriginalAccount": "Unavailable; release follow-up is pending",
+    "transport": "Windows test processes use a process-local resolver. WSL uses a temporary CONNECT proxy for EAI_AGAIN. TLS certificates remain validated.",
+    "ci": [
+      {
+        "repository": "magpie-doubao-work",
+        "commit": "0f56d81340f0bdfd0199dc1cd0b98c870a07b15e",
+        "id": 43562430545,
+        "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/43562430545",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "Tests (windows-2025, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repository": "doubao-work-gateway",
+        "commit": "95a472f57549c40e43ff181d1536c7b62e588130",
+        "id": 43562453867,
+        "url": "https://github.com/3294798852/doubao-work-gateway/actions/runs/43562453867",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "Tests (macos-15, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "installed": {
+      "version": "0.6.3",
+      "spec": "github:3294798852/magpie-doubao-work",
+      "enabled": true,
+      "legacyDisabled": true,
+      "update": [
+        "+ magpie-doubao-work@github:3294798852/magpie-doubao-work#0f56d81",
+        "1 package installed [2.07s]"
+      ]
+    },
+    "localMagpie": {
+      "version": "0.6.3",
+      "status": 200,
+      "text": "OK",
+      "finish": "stop",
+      "passed": true
+    }
+  },
+  "browserStartup": {
+    "date": "2026-11-27",
+    "version": "0.6.4",
+    "reproduced": {
+      "os": "Windows",
+      "runtime": "Bun 1.3.14",
+      "browser": "Chrome 158",
+      "old": "Original 503 sign-in error after pipe handshake timeout",
+      "new": "Passed loopback WebSocket handshake"
+    },
+    "realLoginEntry": [
+      {
+        "platform": "win32",
+        "runtime": "Node 24.18.0",
+        "browser": "chrome",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 2093,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Node 24.18.0",
+        "browser": "edge",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 3452,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.3.14",
+        "browser": "chrome",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 2085,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.3.14",
+        "browser": "edge",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 3482,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.4.5",
+        "browser": "chrome",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 2145,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.4.5",
+        "browser": "edge",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 3480,
+        "passed": true
+      }
+    ],
+    "host": {
+      "magpie": "0.1.4676",
+      "bun": "1.4.5",
+      "result": "passed"
+    },
+    "localFullSuiteBaseline": {
+      "plugin": 79,
+      "gateway": 127
+    },
+    "affectedRecheck": {
+      "browserStartup": 11,
+      "browserLogin": 13
+    },
+    "currentTestCounts": {
+      "plugin": 84,
+      "gateway": 132
+    },
+    "installed": {
+      "version": "0.6.4",
+      "spec": "github:3294798852/magpie-doubao-work",
+      "enabled": true,
+      "legacyDisabled": true,
+      "update": [
+        "+ magpie-doubao-work@github:3294798852/magpie-doubao-work#6086935",
+        "1 package installed [2.35s]"
+      ]
+    },
+    "installedEntry": [
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.4.5",
+        "browser": "chrome",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 1838,
+        "passed": true
+      },
+      {
+        "platform": "win32",
+        "runtime": "Bun 1.4.5",
+        "browser": "edge",
+        "chromiumVersion": "158.0.0.0",
+        "transport": "loopback-websocket",
+        "entry": "browserSignIn",
+        "cancelledAndCleaned": true,
+        "elapsedMs": 2938,
+        "passed": true
+      }
+    ],
+    "proxyControls": [
+      {
+        "runtime": "Node",
+        "passed": true
+      },
+      {
+        "runtime": "Bun",
+        "passed": true
+      }
+    ],
+    "ci": [
+      {
+        "repository": "magpie-doubao-work",
+        "commit": "608693528dd5245b041952afe882c789bb2cb17d",
+        "id": 45864013319,
+        "url": "https://github.com/3294798852/magpie-doubao-work/actions/runs/45864013319",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "Tests (macos-15, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Browser (windows-2025, Bun 1.3.14)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Browser (windows-2025, Bun 1.4.5)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repository": "doubao-work-gateway",
+        "commit": "d08b756a1230d275d4c541ae31be4f36aa32e8ea",
+        "id": 45864036543,
+        "url": "https://github.com/3294798852/doubao-work-gateway/actions/runs/45864036543",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "name": "Browser (windows-2025, Bun 1.4.5)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (ubuntu-24.04, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (windows-2025, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 24)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Browser (windows-2025, Bun 1.3.14)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Tests (macos-15, Node 22)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "pending": [
+      "Original remote device needs diagnostic capture",
+      "Initial one-off Edge close timeout remains documented; current full-entry checks pass",
+      "Manual account login on the remote device"
+    ]
+  }
+}
